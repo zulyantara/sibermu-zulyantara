@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data Mahasiswa</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Data Mahasiswa</h1>
+            <h3>Selamat datang di halaman data mahasiswa</h3>
+            <p>Halaman ini memungkinkan Anda untuk menginput, menelusuri, dan memperbarui data mahasiswa dengan efisien. Semua informasi penting seperti NIM, nama, dan jurusan dapat dikelola dari sini.</p>
+        </header>
+
+        <section class="table-section">
+            <table class="student-table">
+                <thead>
+                    <tr>
+                        <th>Nama</th>
+                        <th>NIM</th>
+                        <th>Jurusan</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Fulan 1</td>
+                        <td>202509001</td>
+                        <td>Sistem Informasi</td>
+                    </tr>
+                    <tr>
+                        <td>Fulan 2</td>
+                        <td>202509002</td>
+                        <td>Teknik Informasi</td>
+                    </tr>
+                    <tr>
+                        <td>Fulanah 1</td>
+                        <td>202509003</td>
+                        <td>Desain Komunikasi Visual</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section class="introduction">
+            <h2>Perkenalan Mahasiswa</h2>
+            <p>Halo nama Saya Zulyantara, Saya adalah mahasiswa Sistem Informasi (SI) dari Bogor. Saya tertarik dengan SI karena saya suka proses pembuatan aplikasi</p>
+        </section>
+
+        <section class="form-section">
+            <h4>Input Data Mahasiswa</h4>
+            <form action="">
+                <table class="form-table">
+                    <tr>
+                        <td>Nama:</td>
+                    </tr>
+                    <tr>
+                        <td><input type="text" name="nama" id="nama"></td>
+                    </tr>
+                    <tr>
+                        <td>Umur:</td>
+                    </tr>
+                    <tr>
+                        <td><input type="text" name="umur" id="umur"></td>
+                    </tr>
+                    <tr>
+                        <td>Email:</td>
+                    </tr>
+                    <tr>
+                        <td><input type="email" name="email" id="email"></td>
+                    </tr>
+                    <tr>
+                        <td>Tanggal Lahir:</td>
+                    </tr>
+                    <tr>
+                        <td><input type="date" name="tanggal_lahir" id="tanggal_lahir"></td>
+                    </tr>
+                    <tr>
+                        <td>Hobi:</td>
+                    </tr>
+                    <tr>
+                        <td><input type="checkbox" name="hobi_membaca" id="hobi_membaca" value="membaca"> Membaca</td>
+                    </tr>
+                    <tr>
+                        <td><input type="checkbox" name="hobi_olahraga" id="hobi_olahraga" value="olahraga"> Olahraga</td>
+                    </tr>
+                    <tr>
+                        <td><input type="checkbox" name="hobi_gaming" id="hobi_gaming" value="gaming"> Gaming</td>
+                    </tr>
+                    <tr>
+                        <td>Jenis Kelamin:</td>
+                    </tr>
+                    <tr>
+                        <td><input type="radio" name="jenis_kelamin" id="laki-laki" value="Laki-Laki"> Laki-Laki</td>
+                    </tr>
+                    <tr>
+                        <td><input type="radio" name="jenis_kelamin" id="perempuan" value="Perempuan"> Perempuan</td>
+                    </tr>
+                    <tr>
+                        <td>Jurusan:</td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <select name="jurusan" id="jurusan">
+                                <option value="Sistem Informasi">Sistem Informasi</option>
+                                <option value="Teknik Informasi">Teknik Informasi</option>
+                                <option value="Desain Komunikasi Visual">Desain Komunikasi Visual</option>
+                            </select>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><input type="button" value="Kirim" class="submit-btn"></td>
+                    </tr>
+                </table>
+            </form>
+        </section>
+    </div>
+</body>
+</html>
